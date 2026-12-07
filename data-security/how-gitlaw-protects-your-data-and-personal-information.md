@@ -68,7 +68,7 @@ When you use GitLaw's AI features (document review, drafting, clause analysis), 
 Important things to know:
 
 - **Data minimization:** We send only the data needed for the specific AI task you've requested.
-- **No model training:** GitLaw does not train AI models on your documents, and the terms of Anthropic, OpenAI and Google say they do not use your inputs to train theirs. Your contract data is processed for your request only - it does not become part of any AI training dataset.
+- **No model training:** GitLaw does not train AI models on your documents, and the terms of Anthropic, OpenAI and Google say they do not use your inputs to train theirs. Your contract data is processed for your request only. GitLaw does not add it to any AI training dataset.
 - **Zero data retention:** Anthropic and OpenAI work under zero data retention agreements - they do not store your data after processing is complete. Google keeps request data for a limited time, only for abuse monitoring, and does not use it for training.
 - **Conversation logging**: Your AI conversation chain is recorded on our own infrastructure, which we use to debug, monitor, and improve the quality of AI responses. It is not sent to a third party and is not used for model training. At GitLaw we carefully limit who inside GitLaw has access to it.
 - **Optional:** AI features are optional. You can use GitLaw's editor, collaboration, and version control features without ever triggering AI processing.

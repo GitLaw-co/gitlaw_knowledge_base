@@ -7,7 +7,7 @@ excerpt: Bring your existing contracts into GitLaw in bulk - GitLaw preserves tr
 
 If your contracts live in a folder of Word documents or PDFs, you can bring them into GitLaw all at once. GitLaw stores the originals exactly as they are, extracts the key details automatically, and only converts a file to its editable format when you actually open it to make changes.
 
-Prefer to watch? This video starts with 16 contracts being uploaded in one go.
+Or watch how to upload your contracts:
 
 [![Watch how to upload contracts to GitLaw](https://i.ytimg.com/vi/_XZcZ2RWgTo/maxresdefault.jpg)](https://www.youtube.com/watch?v=_XZcZ2RWgTo&t=29s)
 

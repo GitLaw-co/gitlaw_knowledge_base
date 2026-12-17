@@ -25,7 +25,7 @@ In the main menu, click **Files**, then select **Upload files**. You can also up
 
 ##### Step 2: Select your files
 
-Choose one or more files from your device (up to 20MB each, or 3MB on the Free plan), or use **Add from Google Drive** (up to 20 files per batch). Processing is limited by your monthly allowance. If a batch would exceed your remaining allowance, GitLaw processes files in order and holds the rest with a clear message.
+Choose one or more files from your device (up to 20MB each for DOCX and PDF, 10MB for TXT, MD and HTML, or 3MB for any file on the Free plan), or use **Add from Google Drive** (up to 20 files per batch). Processing is limited by your monthly allowance. If a batch would exceed your remaining allowance, GitLaw processes files in order and holds the rest with a clear message.
 
 ##### Step 3: Watch extraction run
 

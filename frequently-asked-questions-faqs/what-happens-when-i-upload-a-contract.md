@@ -26,7 +26,7 @@ GitLaw saves your original file, then reads it. This reading step is called **in
 
 Word (DOCX), PDF, text (TXT), Markdown and HTML files. You can add them from your device, Google Drive, OneDrive or Dropbox.
 
-- **File size** - up to 20MB per file, or 3MB on the Free plan.
+- **File size** - up to 20MB for Word and PDF files, and 10MB for text, Markdown and HTML files. On the Free plan, up to 3MB for any file.
 - **A whole folder** - up to 500 files at a time from your device. GitLaw keeps your subfolders.
 - **Google Drive, OneDrive and Dropbox** - up to 20 files at a time.
 

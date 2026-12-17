@@ -7,10 +7,6 @@ excerpt: GitLaw remembers key facts about your business, contracts, and counterp
 
 Every time you start a chat in GitLaw, the Agent loads what it already knows about you - your company details, how you like contracts written, and notes on the counterparties you deal with. This collection of knowledge is called your **Memory**, and the individual notes it contains are called **Context Files**.
 
-Prefer to watch? This video starts with what Memory holds after you upload contracts, and how to edit it.
-
-[![Watch how Memory works in GitLaw](https://i.ytimg.com/vi/_XZcZ2RWgTo/maxresdefault.jpg)](https://www.youtube.com/watch?v=_XZcZ2RWgTo&t=131s)
-
 ### What GitLaw remembers
 
 Memory is organised into distinct layers:

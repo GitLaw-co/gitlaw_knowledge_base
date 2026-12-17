@@ -7,10 +7,6 @@ excerpt: 'Keep track of renewal deadlines, expiry dates, and payment milestones 
 
 Never miss a renewal window or payment deadline. GitLaw lets you attach reminders directly to documents and contacts, sends you an email when the date arrives, and groups everything by urgency so you can see what needs attention at a glance.
 
-Prefer to watch? This video starts with the contract deadlines GitLaw found after an upload, and the clause behind one of them.
-
-[![Watch how GitLaw finds contract deadlines](https://i.ytimg.com/vi/_XZcZ2RWgTo/maxresdefault.jpg)](https://www.youtube.com/watch?v=_XZcZ2RWgTo&t=63s)
-
 ### Create a reminder manually
 
 1. **Open the Reminders area** from the main navigation.

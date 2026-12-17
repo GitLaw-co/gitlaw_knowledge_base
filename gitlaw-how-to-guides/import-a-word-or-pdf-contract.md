@@ -7,6 +7,10 @@ excerpt: Bring your existing contracts into GitLaw in bulk - GitLaw preserves tr
 
 If your contracts live in a folder of Word documents or PDFs, you can bring them into GitLaw all at once. GitLaw stores the originals exactly as they are, extracts the key details automatically, and only converts a file to its editable format when you actually open it to make changes.
 
+Prefer to watch? This video starts with 16 contracts being uploaded in one go.
+
+[![Watch how to upload contracts to GitLaw](https://i.ytimg.com/vi/_XZcZ2RWgTo/maxresdefault.jpg)](https://www.youtube.com/watch?v=_XZcZ2RWgTo&t=29s)
+
 #### Accepted formats
 
 GitLaw accepts **DOCX** and **PDF** files from your device. You can also use **Add from Google Drive**, which additionally accepts native Google Docs, TXT, MD and HTML - up to 20 files per batch. DOCX files with tracked changes and comments are supported: revision marks and comments (including author and timestamp) are preserved on import.

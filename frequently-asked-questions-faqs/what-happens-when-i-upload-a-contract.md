@@ -1,5 +1,5 @@
 ---
-title: What happens when I upload a contract?
+title: All your contracts in one place, organised and tracked for renewal dates
 slug: what-happens-when-i-upload-a-contract
 category: frequently-asked-questions-faqs
 excerpt: 'GitLaw saves your original file, then reads it and fills in the parties, dates, status and category, so you can track all your contracts in one place.'

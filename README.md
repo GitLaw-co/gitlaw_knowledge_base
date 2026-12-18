@@ -50,7 +50,7 @@ Frequently asked questions
 - [Verified publisher badges: what they mean and how to get one](frequently-asked-questions-faqs/verified-publisher-badges.md)
 - [What happens to my documents if I cancel or delete my account?](frequently-asked-questions-faqs/what-happens-to-my-documents-if-i-cancel-or-delete-my-account.md)
 - [Who gets a reminder email?](frequently-asked-questions-faqs/what-happens-to-reminders-when-someone-leaves.md)
-- [What happens when I upload a contract?](frequently-asked-questions-faqs/what-happens-when-i-upload-a-contract.md)
+- [All your contracts in one place, organised and tracked for renewal dates](frequently-asked-questions-faqs/what-happens-when-i-upload-a-contract.md)
 - [What is an organisation in GitLaw?](frequently-asked-questions-faqs/what-is-an-organisation-in-gitlaw.md)
 - [What jurisdictions does GitLaw support?](frequently-asked-questions-faqs/what-jurisdictions-does-gitlaw-support.md)
 - [Where does the name GitLaw come from?](frequently-asked-questions-faqs/where-does-the-name-gitlaw-come-from.md)

@@ -7,6 +7,10 @@ excerpt: 'GitLaw saves your original file, then reads it and fills in the partie
 
 GitLaw saves your original file, then reads it. This reading step is called **indexing**. It finds who the contract is with, the key dates, its status and what type of contract it is. You don't need to label or rename your files first.
 
+Watch 16 contracts being uploaded and indexed:
+
+[![Watch how GitLaw indexes your contracts](https://i.ytimg.com/vi/_XZcZ2RWgTo/maxresdefault.jpg)](https://www.youtube.com/watch?v=_XZcZ2RWgTo)
+
 ## What does GitLaw find in each contract?
 
 - **Parties and people** - the companies and people named in the contract, saved as contacts.

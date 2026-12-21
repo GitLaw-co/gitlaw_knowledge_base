@@ -19,7 +19,7 @@ This article explains how GitLaw handles personally identifiable information (PI
 - All data is encrypted at rest and in transit
 - Customer data is stored in the United States, on Google Cloud
 - Your private documents are never visible to other users or competitors
-- AI features use third-party providers (Anthropic, OpenAI and Google) that do not train on your data
+- AI features use third-party providers (including Anthropic, OpenAI and Google) that do not train on your data
 - You can access, export, and delete your data at any time
 - GitLaw has a SOC 2 Type 2 report from an independent auditor and follows GDPR best practices
 
@@ -63,13 +63,13 @@ GitLaw uses multiple layers to prevent unauthorized access:
 
 #### Does AI process my contract data?
 
-When you use GitLaw's AI features (document review, drafting, clause analysis), your document content is sent to third-party AI providers for processing (OpenAI, Anthropic and Google). Our AI providers do not use your data to train their models. We may use de-identified or aggregated data to improve GitLaw's features over time (e.g. statistical patterns like clause frequency for the benefit of all GitLaw users), but your document content is never exposed to other users or used to train AI models.
+When you use GitLaw's AI features (document review, drafting, clause analysis), your document content is sent to third-party AI providers for processing (including Anthropic, OpenAI, Google, xAI, Mistral AI and Voyage AI). Our AI providers do not use your data to train their models. We may use de-identified or aggregated data to improve GitLaw's features over time (e.g. statistical patterns like clause frequency for the benefit of all GitLaw users), but your document content is never exposed to other users or used to train AI models.
 
 Important things to know:
 
 - **Data minimization:** We send only the data needed for the specific AI task you've requested.
 - **No model training:** GitLaw does not train AI models on your documents, and our AI providers do not use your inputs to train theirs. Your contract data is processed for your request only - it does not become part of any AI training dataset.
-- **Zero data retention:** Anthropic and OpenAI work under zero data retention agreements - they do not store your data after processing is complete. Google keeps request data for a limited time, only for abuse monitoring, and does not use it for training. See [How does zero data retention work in GitLaw?](/knowledge-base/how-zero-data-retention-works) for every provider.
+- **Zero data retention:** Anthropic, OpenAI, xAI and Mistral AI work under zero data retention - they do not store your data after processing is complete. Google keeps request data for a limited time, only for abuse monitoring, and does not use it for training. See [How does zero data retention work in GitLaw?](/knowledge-base/how-zero-data-retention-works) for every provider.
 - **Conversation logging**: Your AI conversation chain is recorded on our own infrastructure, which we use to debug, monitor, and improve the quality of AI responses. It is not sent to a third party and is not used for model training. At GitLaw we carefully limit who inside GitLaw has access to it.
 - **Optional:** AI features are optional. You can use GitLaw's editor, collaboration, and version control features without ever triggering AI processing.
 

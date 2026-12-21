@@ -27,7 +27,7 @@ Before you start: you need to be an **Owner** of the organisation. Admins and Me
 
 5. Click **Save**.
 
-To remove the logo, open the same dialog and click **Remove**.
+To remove the logo, open the same dialog, click **Remove**, then click **Save**.
 
 ## What kind of image can I upload?
 
@@ -75,7 +75,7 @@ Emails show the GitLaw logo. The signing page shows no logo. Inside GitLaw, your
 
 ### My logo is white or very light. Will it show up?
 
-GitLaw shows your logo exactly as you upload it, with no background added. A white logo on a transparent background can disappear on a white email or signing page. If the previews in the upload dialog look empty, upload a darker version.
+GitLaw doesn't change your logo's colours. Emails and the signing page are white, and inside GitLaw the logo sits on a white tile, so a white logo on a transparent background can disappear. If the previews in the upload dialog look empty, upload a darker version.
 
 ### Should I upload a wide logo or a square icon?
 

@@ -38,7 +38,7 @@ It covers what AI providers keep. It does not change what GitLaw stores for you:
 
 - **Your documents** stay in your account until you delete them.
 - **Your AI chats** are saved so you can come back to them, until you delete them.
-- **A record of AI requests** is kept on GitLaw's own infrastructure, so GitLaw can fix problems and check the quality of answers. It is not sent to a third party, and only a small number of team members who need it for their role can see it.
+- **A record of AI requests** is kept on GitLaw's own infrastructure, so GitLaw can fix problems and check the quality of answers. The quality checks send parts of it to OpenAI, under zero data retention. Only a small number of team members who need it for their role can see it.
 
 ## Is my data used to train AI models?
 

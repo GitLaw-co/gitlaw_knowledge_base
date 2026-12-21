@@ -6,7 +6,7 @@ excerpt: "Which of GitLaw's AI providers keep nothing after processing your requ
 updated: '2026-12-21'
 ---
 
-Zero data retention (ZDR) means an AI provider keeps no copy of your content once it has answered a request. Anthropic, OpenAI, xAI and Mistral AI work this way for GitLaw. Voyage AI deletes content once it is processed. Google and Cloudflare are not covered: Google keeps request data for a limited time to monitor abuse. None of them use your content to train their models.
+Zero data retention (ZDR) means an AI provider keeps no copy of your content once it has answered a request. Most of the AI providers GitLaw uses work this way, and a few do not. The table below lists each one. None of them use your content to train their models.
 
 ## What zero data retention means
 

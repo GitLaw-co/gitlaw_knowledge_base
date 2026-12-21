@@ -24,6 +24,7 @@ Articles carry YAML frontmatter with `title`, `slug`, `category`, and `excerpt`.
 ### Frequently Asked Questions (FAQs)
 Frequently asked questions
 
+- [Your organisation's logo: how to add it and where it shows](frequently-asked-questions-faqs/add-your-organisation-logo.md)
 - [AI credits and top-ups: how they work](frequently-asked-questions-faqs/ai-credits-and-top-ups.md)
 - [Are electronic signatures legally binding?](frequently-asked-questions-faqs/are-electronic-signatures-legally-binding.md)
 - [If I invite a colleague, can they see my personal contacts and files?](frequently-asked-questions-faqs/can-colleagues-see-my-personal-contacts-and-files.md)

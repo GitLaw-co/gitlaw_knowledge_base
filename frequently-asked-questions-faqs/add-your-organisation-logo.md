@@ -101,6 +101,10 @@ Upload your full logo, the one you use on your website and documents. You can up
 
 Your profile picture is you as a person and shows next to your name. You change it in your own profile, and it is always cropped to a square. The organisation logo represents your organisation, can be wide or square, and only Owners can change it in the organisation's settings.
 
+### Does the logo appear on exported or signed documents?
+
+Not at the moment. The logo shows in emails and on the signing page, not inside the document or its PDF.
+
 ### Does the logo show when I share a document by link?
 
 Not at the moment. Someone who opens a document from a share link ("anyone with the link") doesn't see your logo. Someone you invited by email does.

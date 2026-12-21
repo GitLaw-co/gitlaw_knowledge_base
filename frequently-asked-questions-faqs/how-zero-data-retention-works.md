@@ -2,11 +2,11 @@
 title: How does zero data retention work in GitLaw?
 slug: how-zero-data-retention-works
 category: frequently-asked-questions-faqs
-excerpt: "Which of GitLaw's AI providers keep nothing after processing your request, which one does not, and what GitLaw itself stores."
+excerpt: "Which of GitLaw's AI providers keep nothing after processing your request, which do not, and what GitLaw itself stores."
 updated: '2026-12-21'
 ---
 
-Zero data retention (ZDR) means an AI provider keeps no copy of your content once it has answered a request. Anthropic, OpenAI, xAI and Mistral AI work this way for GitLaw. Google does not: it keeps request data for a limited time to monitor abuse. None of them use your content to train their models.
+Zero data retention (ZDR) means an AI provider keeps no copy of your content once it has answered a request. Anthropic, OpenAI, xAI and Mistral AI work this way for GitLaw. Voyage AI deletes content once it is processed. Google and Cloudflare are not covered: Google keeps request data for a limited time to monitor abuse. None of them use your content to train their models.
 
 ## What zero data retention means
 
@@ -16,21 +16,21 @@ Under zero data retention, the provider skips that step. It processes the reques
 
 ## Which providers it covers
 
-| Provider            | What it does in GitLaw                                               | What it keeps after processing                                                        |
-| ------------------- | -------------------------------------------------------------------- | ------------------------------------------------------------------------------------- |
-| Anthropic           | The AI assistant's main model: chat, drafting, review and edits      | Nothing - zero data retention                                                         |
-| OpenAI              | Finding templates and checking the quality of AI answers             | Nothing - zero data retention                                                         |
-| xAI                 | Drafting new documents and web search                                | Nothing - zero data retention                                                         |
-| Mistral AI          | Reading the text of PDF files                                        | Nothing - zero data retention                                                         |
-| Voyage AI           | Indexing your saved documents for search                             | Nothing - it deletes content once processed                                           |
-| Google (Gemini API) | Analysing files, playbook checks and finding signature fields        | Request data, for a limited time, for abuse monitoring only. No zero data retention   |
-| Cloudflare          | Opening web pages you link in a chat, so the assistant can read them | No zero data retention agreement. It receives the link, not the files in your account |
+| Provider            | What it does in GitLaw                                               | What it keeps after processing                                                      |
+| ------------------- | -------------------------------------------------------------------- | ----------------------------------------------------------------------------------- |
+| Anthropic           | The AI assistant's main model: chat, drafting, review and edits      | Nothing - zero data retention                                                       |
+| OpenAI              | Finding templates and checking the quality of AI answers             | Nothing - zero data retention                                                       |
+| xAI                 | Drafting new documents and web search                                | Nothing - zero data retention                                                       |
+| Mistral AI          | Reading the text of PDF files                                        | Nothing - zero data retention                                                       |
+| Voyage AI           | Indexing your saved documents for search                             | Nothing - it deletes content once processed                                         |
+| Google (Gemini API) | Analysing files, playbook checks and finding signature fields        | Request data, for a limited time, for abuse monitoring only. No zero data retention |
+| Cloudflare          | Opening web pages you link in a chat, so the assistant can read them | No zero data retention agreement                                                    |
 
 The full list of providers that process your data is in [GitLaw Subprocessors](/knowledge-base/gitlaw-subprocessors).
 
 ## Do I need to switch it on?
 
-No. Zero data retention is set on GitLaw's accounts with each provider, so it applies to every user on every plan. There is no setting to change.
+No. For each provider marked zero data retention in the table, it is set on GitLaw's account with that provider, so it applies to every user on every plan. There is no setting to change.
 
 ## What zero data retention does not cover
 

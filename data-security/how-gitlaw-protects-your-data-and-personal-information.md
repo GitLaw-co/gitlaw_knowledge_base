@@ -3,7 +3,7 @@ title: How GitLaw Protects Your Data and Personal Information
 slug: how-gitlaw-protects-your-data-and-personal-information
 category: data-security
 excerpt: Your contracts contain sensitive information - names, email addresses, financial terms, and business details. This guide explains exactly how GitLaw stores, processes, and protects that data.
-updated: '2026-11-26'
+updated: '2026-12-21'
 ---
 
 Your contracts contain sensitive information - names, email addresses, financial terms, and business details. This guide explains exactly how GitLaw stores, processes, and protects that data.
@@ -69,7 +69,7 @@ Important things to know:
 
 - **Data minimization:** We send only the data needed for the specific AI task you've requested.
 - **No model training:** GitLaw does not train AI models on your documents, and our AI providers do not use your inputs to train theirs. Your contract data is processed for your request only - it does not become part of any AI training dataset.
-- **Zero data retention:** Anthropic and OpenAI work under zero data retention agreements - they do not store your data after processing is complete. Google keeps request data for a limited time, only for abuse monitoring, and does not use it for training.
+- **Zero data retention:** Anthropic and OpenAI work under zero data retention agreements - they do not store your data after processing is complete. Google keeps request data for a limited time, only for abuse monitoring, and does not use it for training. See [How does zero data retention work in GitLaw?](/knowledge-base/how-zero-data-retention-works) for every provider.
 - **Conversation logging**: Your AI conversation chain is recorded on our own infrastructure, which we use to debug, monitor, and improve the quality of AI responses. It is not sent to a third party and is not used for model training. At GitLaw we carefully limit who inside GitLaw has access to it.
 - **Optional:** AI features are optional. You can use GitLaw's editor, collaboration, and version control features without ever triggering AI processing.
 

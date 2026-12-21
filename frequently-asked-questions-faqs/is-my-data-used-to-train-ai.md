@@ -3,7 +3,7 @@ title: Is my data used to train AI models?
 slug: is-my-data-used-to-train-ai
 category: frequently-asked-questions-faqs
 excerpt: "No: your contracts are not used to train AI models, by GitLaw or by its AI providers."
-updated: '2026-11-26'
+updated: '2026-12-21'
 ---
 
 No. Your contracts and document content are not used to train AI models - by GitLaw or by the AI providers that power GitLaw's features.
@@ -15,7 +15,7 @@ When you use GitLaw's AI features (document review, drafting, clause analysis), 
 A few specifics worth knowing:
 
 - **No model training.** GitLaw's AI providers contractually do not use your inputs to train their models. Your contract data is processed for your request only.
-- **Zero data retention.** Anthropic and OpenAI work under zero data retention agreements - they do not store your data after processing is complete. Google keeps request data for a limited time, only for abuse monitoring, and does not use it for training.
+- **Zero data retention.** Anthropic and OpenAI work under zero data retention agreements - they do not store your data after processing is complete. Google keeps request data for a limited time, only for abuse monitoring, and does not use it for training. See [How does zero data retention work in GitLaw?](/knowledge-base/how-zero-data-retention-works) for every provider.
 - **Data minimisation.** Only the data needed for the specific task you trigger is sent to an AI provider.
 - **AI features are optional.** You can use GitLaw's editor, collaboration, and version control features without ever triggering AI processing.
 

@@ -37,6 +37,7 @@ Frequently asked questions
 - [How do I cancel or change my plan?](frequently-asked-questions-faqs/how-do-i-cancel-or-change-my-plan.md)
 - [How does billing work?](frequently-asked-questions-faqs/how-does-billing-work.md)
 - [How does GitLaw review and redline my contracts?](frequently-asked-questions-faqs/how-does-gitlaw-review-and-redline-my-contracts.md)
+- [How does zero data retention work in GitLaw?](frequently-asked-questions-faqs/how-zero-data-retention-works.md)
 - [How is GitLaw different from ChatGPT?](frequently-asked-questions-faqs/how-is-gitlaw-different-from-chatgpt.md)
 - [If templates are free, how do you make money?](frequently-asked-questions-faqs/if-templates-are-free-how-do-you-make-money.md)
 - [How do I invite my team, family, or lawyer?](frequently-asked-questions-faqs/invite-your-team-family-or-lawyer.md)

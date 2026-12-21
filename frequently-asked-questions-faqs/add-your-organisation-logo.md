@@ -42,26 +42,37 @@ GitLaw keeps your logo in its own shape. A wide logo is not cropped to a square.
 
 ## Where does my logo show?
 
-**To people outside your organisation**, your logo shows whole and in its own shape:
+People outside your organisation see your logo whole and in its own shape. Your team sees it inside GitLaw.
 
-- **Emails GitLaw sends for your organisation**: signing requests and reminders, shares and access requests, invitations to join, lawyer review requests and negotiation emails. Your logo replaces the GitLaw logo, with "via GitLaw" next to it.
+### Signature email
 
-  ![A signing reminder email with the organisation's logo and "via GitLaw"](https://git.law/kb-images/add-your-organisation-logo/email.png)
+Signing requests and reminders show your logo at the top, in place of the GitLaw logo, with "via GitLaw" next to it.
 
-- **The signing page**, above the document title.
+![A signature email with the organisation's logo and "via GitLaw" at the top](https://git.law/kb-images/add-your-organisation-logo/email.png)
 
-  ![The signing page with the organisation's logo above the title](https://git.law/kb-images/add-your-organisation-logo/signing-page.png)
+Other emails GitLaw sends for your organisation do the same: shares and access requests, invitations to join, lawyer review requests and negotiation emails.
 
-- **The document preview** someone sees when they open a document you shared with them by email, and the page where they accept an invitation to join your organisation.
-- **Your public profile**, if your organisation is public. Here the logo sits in a rounded square.
+### Signing page
 
-**To your team**, the logo shows:
+The page where people sign shows your logo above the document title.
 
-- Above the chat box when you start a new chat. Click it to switch organisation.
+![The signing page with the organisation's logo at the top left, above the document title](https://git.law/kb-images/add-your-organisation-logo/signing-page.png)
 
-  ![The organisation's logo above "Your contracts, handled." on the new chat page](https://git.law/kb-images/add-your-organisation-logo/new-chat-badge.png)
+### Document preview and invitations
 
-- In the sidebar, the organisation menu, organisation settings and the share dialog. These places use a rounded square. A wide logo fits whole inside it, with a small margin.
+Someone who opens a document you shared with them by email sees your logo at the top of the preview. So does someone accepting an invitation to join your organisation.
+
+### Public profile
+
+If your organisation is public, its profile shows your logo in a rounded square.
+
+### Inside GitLaw, for your team
+
+Your team sees the logo above the chat box when they start a new chat. Clicking it switches organisation.
+
+![The organisation's logo above "Your contracts, handled." on the new chat page](https://git.law/kb-images/add-your-organisation-logo/new-chat-badge.png)
+
+It also shows in the sidebar, the organisation menu, organisation settings and the share dialog. These places use a rounded square. A wide logo fits whole inside it, with a small margin.
 
 ## Frequently asked questions
 

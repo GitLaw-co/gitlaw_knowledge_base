@@ -65,7 +65,7 @@ The page where people sign shows your logo above the document title.
 
 ### Document preview and invitations
 
-Someone who opens a document you shared with them by email sees your logo at the top of the preview. So does someone accepting an invitation to join your organisation.
+Someone who opens a document you shared with them, by email or by a share link, sees your logo at the top of the preview. So does someone accepting an invitation to join your organisation.
 
 ### Public profile
 
@@ -107,7 +107,7 @@ Not at the moment. The logo shows in emails and on the signing page, not inside 
 
 ### Does the logo show when I share a document by link?
 
-Not at the moment. Someone who opens a document from a share link ("anyone with the link") doesn't see your logo. Someone you invited by email does.
+Yes. Someone who opens a document from a share link sees your logo at the top of the page, just like someone you invited by email.
 
 ## Related articles
 

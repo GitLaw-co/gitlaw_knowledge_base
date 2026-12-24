@@ -107,7 +107,7 @@ Not at the moment. The logo shows in emails and on the signing page, not inside 
 
 ### Does the logo show when I share a document by link?
 
-Yes. Someone who opens a document from a share link sees your logo at the top of the page, just like someone you invited by email.
+Yes, on the page the share link opens: someone who opens a document from a share link sees your logo at the top, just like someone you invited by email. Someone who is signed in and already has access to the document goes straight to the document, where the logo does not show.
 
 ## Related articles
 

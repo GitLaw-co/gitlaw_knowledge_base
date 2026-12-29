@@ -7,9 +7,13 @@ excerpt: Bring your existing contracts into GitLaw in bulk - GitLaw preserves tr
 
 If your contracts live in a folder of Word documents or PDFs, you can bring them into GitLaw all at once. GitLaw stores the originals exactly as they are, extracts the key details automatically, and only converts a file to its editable format when you actually open it to make changes.
 
+Or watch how to upload your contracts:
+
+[![Watch how to upload contracts to GitLaw](https://i.ytimg.com/vi/_XZcZ2RWgTo/maxresdefault.jpg)](https://www.youtube.com/watch?v=_XZcZ2RWgTo&t=29s)
+
 #### Accepted formats
 
-GitLaw accepts **DOCX** and **PDF** files from your device. You can also use **Add from Google Drive**, which additionally accepts native Google Docs, TXT, MD and HTML - up to 20 files per batch. DOCX files with tracked changes and comments are supported: revision marks and comments (including author and timestamp) are preserved on import.
+GitLaw accepts **DOCX**, **PDF**, TXT, MD and HTML files. You can also use **Add from Google Drive**, which additionally accepts native Google Docs - up to 20 files per batch. DOCX files with tracked changes and comments are supported: revision marks and comments (including author and timestamp) are preserved on import.
 
 ---
 
@@ -21,7 +25,7 @@ In the main menu, click **Files**, then select **Upload files**. You can also up
 
 ##### Step 2: Select your files
 
-Choose one or more DOCX or PDF files from your device, or use **Add from Google Drive** (up to 20 files per batch). Processing is limited by your monthly allowance. If a batch would exceed your remaining allowance, GitLaw processes files in order and holds the rest with a clear message.
+Choose one or more files from your device (up to 20MB each for DOCX and PDF, 10MB for TXT, MD and HTML, or 3MB for any file on the Free plan), or use **Add from Google Drive** (up to 20 files per batch). Processing is limited by your monthly allowance. If a batch would exceed your remaining allowance, GitLaw processes files in order and holds the rest with a clear message.
 
 ##### Step 3: Watch extraction run
 
